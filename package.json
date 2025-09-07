@@ -1,0 +1,22 @@
+{
+  "name": "5",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build:rolldown": "rolldown -c rolldown.config.ts",
+    "build:esbuild": "esbuild src/index.ts --bundle --tsconfig=tsconfig.json --outdir=dist/esbuild"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.0",
+  "devDependencies": {
+    "@types/react": "^19.1.12",
+    "esbuild": "^0.25.9",
+    "react": "^19.1.1",
+    "rolldown": "1.0.0-beta.35",
+    "typescript": "^5.9.2"
+  }
+}
